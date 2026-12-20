@@ -1,0 +1,88 @@
+2026-10-07 06:13:23 INFO    Started devnotes worker pid=27
+2026-10-07 06:23:03 ERROR   Database connection refused (attempt 43)
+2026-10-07 06:36:18 INFO    User login ok user_id=8
+2026-10-07 06:40:39 INFO    GET /notes completed in 73ms
+2026-10-07 06:51:23 WARNING Slow query took 98ms
+2026-10-07 07:05:29 INFO    Started devnotes worker pid=10
+2026-10-07 07:12:55 INFO    User login ok user_id=79
+2026-10-07 07:14:37 DEBUG   Cache hit ratio 62%
+2026-10-07 07:17:09 INFO    GET /notes completed in 6ms
+2026-10-07 07:19:15 INFO    Started devnotes worker pid=65
+2026-10-07 07:23:25 INFO    User login ok user_id=56
+2026-10-07 07:31:54 INFO    GET /notes completed in 30ms
+2026-10-07 07:32:35 DEBUG   Cache hit ratio 4%
+2026-10-07 07:46:07 WARNING Slow query took 26ms
+2026-10-07 07:55:34 INFO    User login ok user_id=49
+2026-10-07 08:07:32 INFO    User login ok user_id=3
+2026-10-07 08:17:17 INFO    GET /notes completed in 50ms
+2026-10-07 08:30:41 INFO    GET /notes completed in 17ms
+2026-10-07 08:38:21 WARNING Slow query took 71ms
+2026-10-07 08:41:02 INFO    GET /notes completed in 16ms
+2026-10-07 08:51:52 DEBUG   Cache hit ratio 48%
+2026-10-07 08:58:12 INFO    GET /notes completed in 56ms
+2026-10-07 08:59:31 INFO    GET /notes completed in 12ms
+2026-10-07 09:09:53 INFO    Started devnotes worker pid=53
+2026-10-07 09:22:58 WARNING Slow query took 69ms
+2026-10-07 09:32:59 INFO    Started devnotes worker pid=2
+2026-10-07 09:45:36 INFO    GET /notes completed in 8ms
+2026-10-07 09:47:14 INFO    Started devnotes worker pid=57
+2026-10-07 09:50:38 INFO    GET /notes completed in 41ms
+2026-10-07 09:56:56 INFO    User login ok user_id=32
+2026-10-07 10:02:15 INFO    GET /notes completed in 51ms
+2026-10-07 10:10:45 INFO    User login ok user_id=85
+2026-10-07 10:12:23 INFO    Started devnotes worker pid=70
+2026-10-07 10:16:13 INFO    GET /notes completed in 95ms
+2026-10-07 10:30:25 INFO    GET /notes completed in 29ms
+2026-10-07 10:38:19 WARNING Slow query took 47ms
+2026-10-07 10:51:57 INFO    User login ok user_id=84
+2026-10-07 10:56:27 INFO    User login ok user_id=35
+2026-10-07 11:02:13 WARNING Slow query took 65ms
+2026-10-07 11:04:19 INFO    Started devnotes worker pid=53
+2026-10-07 11:16:41 DEBUG   Cache hit ratio 63%
+2026-10-07 11:21:47 INFO    Started devnotes worker pid=18
+2026-10-07 11:36:28 DEBUG   Cache hit ratio 30%
+2026-10-07 11:42:00 WARNING Slow query took 27ms
+2026-10-07 11:44:25 INFO    GET /notes completed in 19ms
+2026-10-07 11:45:21 DEBUG   Cache hit ratio 90%
+2026-10-07 11:53:11 INFO    User login ok user_id=59
+2026-10-07 11:55:27 INFO    Started devnotes worker pid=5
+2026-10-07 12:00:23 INFO    GET /notes completed in 50ms
+2026-10-07 12:05:50 ERROR   Database connection refused (attempt 11)
+2026-10-07 12:07:11 INFO    GET /notes completed in 79ms
+2026-10-07 12:14:04 INFO    GET /notes completed in 49ms
+2026-10-07 12:20:57 INFO    GET /notes completed in 29ms
+2026-10-07 12:24:47 INFO    GET /notes completed in 85ms
+2026-10-07 12:32:28 INFO    User login ok user_id=85
+2026-10-07 12:38:00 INFO    Started devnotes worker pid=98
+2026-10-07 12:44:16 DEBUG   Cache hit ratio 78%
+2026-10-07 12:57:28 DEBUG   Cache hit ratio 34%
+2026-10-07 13:11:37 WARNING Slow query took 28ms
+2026-10-07 13:24:52 INFO    Started devnotes worker pid=93
+2026-10-07 13:39:21 INFO    User login ok user_id=55
+2026-10-07 13:53:02 WARNING Slow query took 95ms
+2026-10-07 14:06:12 INFO    Started devnotes worker pid=14
+2026-10-07 14:15:58 INFO    GET /notes completed in 93ms
+2026-10-07 14:27:52 INFO    GET /notes completed in 69ms
+2026-10-07 14:36:06 INFO    GET /notes completed in 93ms
+2026-10-07 14:46:07 WARNING Slow query took 34ms
+2026-10-07 14:49:13 DEBUG   Cache hit ratio 60%
+2026-10-07 15:02:16 DEBUG   Cache hit ratio 31%
+2026-10-07 15:04:51 DEBUG   Cache hit ratio 36%
+2026-10-07 15:18:49 INFO    User login ok user_id=36
+2026-10-07 15:20:36 DEBUG   Cache hit ratio 99%
+2026-10-07 15:30:11 INFO    GET /notes completed in 74ms
+2026-10-07 15:37:15 INFO    Started devnotes worker pid=36
+2026-10-07 15:43:45 INFO    GET /notes completed in 33ms
+2026-10-07 15:57:26 INFO    User login ok user_id=99
+2026-10-07 16:08:08 INFO    Started devnotes worker pid=40
+2026-10-07 16:18:10 INFO    User login ok user_id=34
+2026-10-07 16:32:57 INFO    GET /notes completed in 60ms
+2026-10-07 16:33:34 INFO    GET /notes completed in 60ms
+2026-10-07 16:34:31 DEBUG   Cache hit ratio 62%
+2026-10-07 16:45:44 ERROR   Database connection refused (attempt 28)
+2026-10-07 16:53:02 INFO    Started devnotes worker pid=11
+2026-10-07 16:58:05 DEBUG   Cache hit ratio 71%
+2026-10-07 17:03:46 DEBUG   Cache hit ratio 57%
+2026-10-07 17:07:10 INFO    GET /notes completed in 36ms
+2026-10-07 17:11:55 ERROR   Timeout calling payments-api after 17s
+2026-10-07 17:16:07 INFO    User login ok user_id=19

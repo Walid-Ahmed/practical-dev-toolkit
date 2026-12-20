@@ -1,0 +1,7 @@
+buy coffee
+learn grep
+learn sed
+learn awk
+set up uv
+learn docker
+learn grep

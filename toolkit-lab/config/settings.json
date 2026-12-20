@@ -1,0 +1,12 @@
+{
+  "app": "devnotes",
+  "version": "0.1.0",
+  "features": {
+    "search": true,
+    "export": false
+  },
+  "allowed_hosts": [
+    "localhost",
+    "127.0.0.1"
+  ]
+}
