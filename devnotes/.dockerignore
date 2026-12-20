@@ -1,8 +1,9 @@
 .venv
-__pycache__/
-*.pyc
+**/__pycache__/
+**/*.pyc
 .git
 .pytest_cache
 .ruff_cache
 devnotes.db
 .env
+*.log
